@@ -1,0 +1,15 @@
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/bin/Debug/net10.0/AULAS
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/bin/Debug/net10.0/AULAS.deps.json
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/bin/Debug/net10.0/AULAS.runtimeconfig.json
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/bin/Debug/net10.0/AULAS.dll
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/bin/Debug/net10.0/AULAS.pdb
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/obj/Debug/net10.0/AULAS.GeneratedMSBuildEditorConfig.editorconfig
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/obj/Debug/net10.0/AULAS.AssemblyInfoInputs.cache
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/obj/Debug/net10.0/AULAS.AssemblyInfo.cs
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/obj/Debug/net10.0/AULAS.csproj.CoreCompileInputs.cache
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/obj/Debug/net10.0/AULAS.sourcelink.json
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/obj/Debug/net10.0/AULAS.dll
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/obj/Debug/net10.0/refint/AULAS.dll
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/obj/Debug/net10.0/AULAS.pdb
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/obj/Debug/net10.0/AULAS.genruntimeconfig.cache
+/media/darth-valkorion/Darth_Nihilus/Programacao/GIt-gitHub/WEX-Desenvolvimento-.NET-e-QA/AULAS/obj/Debug/net10.0/ref/AULAS.dll
