@@ -11,7 +11,7 @@ namespace AULAS.Models
         public int Idade { get; set; }
 
         public void Apresentar(){
-            Console.WriteLine($"Ola, meu nome seria {Nome}  e  tenho {Idade}")
+            Console.WriteLine($"Ola, meu nome seria {Nome},  e  tenho {Idade}");
         }
     }
 } 
