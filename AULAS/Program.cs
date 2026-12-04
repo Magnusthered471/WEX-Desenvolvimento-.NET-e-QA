@@ -1,2 +1,2 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿using namespace AULAS.Models;
+Pessoa p = new Pessoa();
