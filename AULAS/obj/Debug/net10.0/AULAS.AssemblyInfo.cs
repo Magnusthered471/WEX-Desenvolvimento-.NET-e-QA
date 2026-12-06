@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AULAS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e16f996d2aa04cb624ff0e93d8082f1677903c9c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ad659fae7cf9c8f3d3cf6635b4267ec100d8faf")]
 [assembly: System.Reflection.AssemblyProductAttribute("AULAS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AULAS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
