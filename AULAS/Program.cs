@@ -1,5 +1,5 @@
 ﻿using AULAS.Models;
-
+/*
 string Presentation = "Hello, world!";
 int Quantity = 10;
 Quantity = 1;
@@ -16,10 +16,10 @@ Console.WriteLine($"The value of the variable Height is: {Height.ToString("0.000
 Console.WriteLine($"The value of the variable Price is: {Price}");
 Console.WriteLine($"The value of the variable Condition is: {Condition}");
 
-/* 
-
 Person p = new Person();
 p.Name = "Wesley";
 p.Age = 25;
 p.Present();
 */
+DateTime data = DateTime.Now.AddDays(365);
+Console.WriteLine(data.ToString("dd/MM/yyyyy HH:ss"));
