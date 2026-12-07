@@ -2,9 +2,13 @@
 
 string Presentation = "Hello, world!";
 int Quantity = 10;
+Quantity = 1;
 double Height = 10.200;
+Height = 3.300;
 decimal Price = 1.80m;
+Price = 1.800m;
 bool Condition = false;
+Condition = !true;
 
 Console.WriteLine(Presentation);
 Console.WriteLine($"The value of the variable Quantity is: {Quantity}");
