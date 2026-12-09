@@ -1,5 +1,15 @@
 ﻿using AULAS.Models;
+// Cast - Casting
+int a = Convert.ToInt32("10");
+int a = int.Parse("20");
+Console.WriteLine(a); 
 /*
+int a = 10;
+int b = 20;
+int c = a + b;
+c += 5;
+
+
 string Presentation = "Hello, world!";
 int Quantity = 10;
 Quantity = 1;
@@ -20,6 +30,7 @@ Person p = new Person();
 p.Name = "Wesley";
 p.Age = 25;
 p.Present();
-*/
+
 DateTime data = DateTime.Now.AddDays(365);
-Console.WriteLine(data.ToString("dd/MM/yyyyy HH:ss"));
+Console.WriteLine(data.ToString("dd/MM/yyyyy HH:ss"))
+*/
