@@ -1,8 +1,36 @@
 ﻿using AULAS.Models;
+
+int a = 10;
+string = a.ToString(): // < --- Onipresente, converte o valor de a para string  tem para todos os tipos de dados, inclusive para string.
 // Cast - Casting
+/*
 int a = Convert.ToInt32("10");
 int a = int.Parse("20");
 Console.WriteLine(a); 
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*
 int a = 10;
 int b = 20;
