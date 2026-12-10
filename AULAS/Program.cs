@@ -1,7 +1,19 @@
 ﻿using AULAS.Models;
 
-int a = 10;
-string = a.ToString(): // < --- Onipresente, converte o valor de a para string  tem para todos os tipos de dados, inclusive para string.
+string a = "10";
+int b = 0;
+int.TryParse(a, out b);
+Console.WriteLine(b);
+/*
+int a = 10; // < --- Implicit conversion, converte o valor de a para double, pois double é maior que int.
+double b = a;
+
+Console.WriteLine(b);
+*/
+/*
+string b = a.ToString(): // < --- Onipresente, converte o valor de a para string  tem para todos os tipos de dados, inclusive para string.
+Console.WriteLine(a);
+*/
 // Cast - Casting
 /*
 int a = Convert.ToInt32("10");
