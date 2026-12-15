@@ -1,10 +1,141 @@
 ﻿using AULAS.Models;
 
+Console.WriteLine("Digite uma volgal");
+string letra = Console.ReadLine();
 
+switch (letra)
+{
+    case "a":
+    case "e":
+    case "i":
+    case "o":
+    case "u":
+        Console.WriteLine($"A letra ({letra}) é uma vogal.");
+        break;
+    default:
+        Console.WriteLine($"A letra ({letra}) não é uma vogal.");
+        break;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+if (letra == "a" || letra == "e" || letra == "i" || letra == "o" || letra == "u")
+{
+    Console.WriteLine($"A letra ({letra}) é uma vogal.");
+}
+else
+{
+    Console.WriteLine($"A letra ({letra}) não é uma vogal.");
+}
+
+*/
+
+
+
+
+
+
+/*
 int Quantity = 0;
-int purchaseQuantity = 10;
-bool isSalePossible = Quantity >= purchaseQuantity;
-if (isSalePossible)
+int purchaseQuantity = 0;
+
+if (Quantity == 0)
+{
+    Console.WriteLine("Compra negada, estoque vazio");
+}
+else if (Quantity >= purchaseQuantity)
 {
     Console.WriteLine("Compra realizada com sucesso!");
 
@@ -13,7 +144,7 @@ else
 {
     Console.WriteLine("Compra negada, estoque insuficiente");
 }
-    
+*/    
 /*
 string a = "10";
 int b = 0;
