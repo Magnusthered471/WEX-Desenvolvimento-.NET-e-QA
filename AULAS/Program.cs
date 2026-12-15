@@ -1,9 +1,25 @@
 ﻿using AULAS.Models;
 
+
+int Quantity = 0;
+int purchaseQuantity = 10;
+bool isSalePossible = Quantity >= purchaseQuantity;
+if (isSalePossible)
+{
+    Console.WriteLine("Compra realizada com sucesso!");
+
+}
+else
+{
+    Console.WriteLine("Compra negada, estoque insuficiente");
+}
+    
+/*
 string a = "10";
 int b = 0;
 int.TryParse(a, out b);
 Console.WriteLine(b);
+*/
 /*
 int a = 10; // < --- Implicit conversion, converte o valor de a para double, pois double é maior que int.
 double b = a;
