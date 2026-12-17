@@ -1,8 +1,28 @@
 ﻿using AULAS.Models;
+/*
+positivo || negativo = positivo
+positivo && negativo = negativo
+positivo || positivo && negativo = !positivo = negativo
+ 
+bool maiorDeIdade = !true;
+bool possuiPermissao = false;
 
-Console.WriteLine("Digite uma volgal");
-string letra = Console.ReadLine();
+if (maiorDeIdade || possuiPermissao)
+{
+    Console.WriteLine("Pode entrar");
 
+}
+else
+{
+
+    Console.WriteLine("Nao pode entrar");
+}
+*/
+// Console.WriteLine("Digite uma volgal");
+// string letra = Console.ReadLine();
+
+
+/*
 switch (letra)
 {
     case "a":
@@ -17,7 +37,7 @@ switch (letra)
         break;
 }
 
-
+*/
 
 
 
